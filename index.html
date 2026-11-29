@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffdce8">
+    <title>Para Ariana 💖</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Corazones decorativos de fondo (se generan con JS) -->
+    <div class="corazones-fondo" id="corazones-fondo" aria-hidden="true"></div>
+
+    <main>
+        <!-- Primera sección: la carta -->
+        <section class="escena activa" id="carta">
+            <article class="tarjeta">
+                <div class="tarjeta-sello" aria-hidden="true">♥</div>
+                <p class="intro">Hay un regalo para</p>
+                <h1 class="nombre">Ariana</h1>
+                <p class="de">de parte de: <strong>Oswald</strong></p>
+                <p class="mensaje">espero que te guste mucho mi Ari,<br>lo hice con mucho cariño.</p>
+                <div class="tarjeta-pie" aria-hidden="true">✦ ✦ ✦</div>
+            </article>
+
+            <p class="leyenda" id="leyenda">Toca el corazón para continuar</p>
+
+            <button class="corazon" id="corazon" type="button"
+                aria-label="Toca el corazón para llenarlo de amor">
+                <svg viewBox="0 0 100 92" role="img" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="brillo" x1="0" y1="1" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#ff4d88"></stop>
+                            <stop offset="55%" stop-color="#e91e63"></stop>
+                            <stop offset="100%" stop-color="#c2185b"></stop>
+                        </linearGradient>
+                    </defs>
+                    <path class="corazon-base"
+                        d="M50 86 C50 86 6 58 6 30 C6 14 18 4 32 4 C41 4 47 9 50 16 C53 9 59 4 68 4 C82 4 94 14 94 30 C94 58 50 86 50 86 Z" />
+                    <path class="corazon-relleno"
+                        d="M50 86 C50 86 6 58 6 30 C6 14 18 4 32 4 C41 4 47 9 50 16 C53 9 59 4 68 4 C82 4 94 14 94 30 C94 58 50 86 50 86 Z" />
+                    <path class="corazon-borde"
+                        d="M50 86 C50 86 6 58 6 30 C6 14 18 4 32 4 C41 4 47 9 50 16 C53 9 59 4 68 4 C82 4 94 14 94 30 C94 58 50 86 50 86 Z" />
+                </svg>
+            </button>
+
+
+        </section>
+
+        <!-- Segunda sección: aparece cuando el corazón se llena -->
+        <section class="escena escena-regalo" id="regalo">
+            <header class="regalo-hero">
+                <p class="regalo-etiqueta">Para mi persona favorita</p>
+                <h2 class="regalo-titulo">Feliz cumpleaños,<br>Ariana</h2>
+                <p class="regalo-intro">Hoy celebro tu vida, tu sonrisa y todo lo bonito que eres. Gracias por existir y por dejarme acompañarte.</p>
+            </header>
+
+            <section class="mensaje-cumple" aria-label="Mensaje de cumpleaños">
+                <div class="mensaje-cumple-card">
+                    <p class="mensaje-cumple-label">Un mensaje para ti</p>
+                    <h3 class="mensaje-cumple-titulo">Hoy es tu día, mi Ari</h3>
+                    <p class="mensaje-cumple-texto">
+                        Hola mi Ari hermosa, que afortunados de estar aqui otro 29 de noviembre, dia en el que cumple años la niña
+                        mas guapa, intelingente, graciosa de todo el mundo. Quiero desearte el mas feliz de los cumpleños  y recordarte
+                        lo muchisimo que significas para si, en verdad soy muy afurtunado de ver en la gran mujer en la que te estas
+                        convirtiendo.  Admiro tu forma de ser, tu fuerza, tu risa que me arregla hasta los días más pesados y esa luz tan tuya que hace mejor todo lo que toca.
+                        Gracias por cada aventura juntos, por tu apoyo y por dejarme quererte así. Deseo que este nuevo año de vida te regale tanta felicidad como la que tú me 
+                        das a mí todos los días, y que sigamos sumando muchísimos 29 de noviembre de la mano. Te amo con todo mi corazón.
+                    </p>
+                    <p class="mensaje-cumple-firma">Con amor, Oswald</p>
+                </div>
+            </section>
+
+            <section class="carrusel-seccion" aria-label="Fotos de Ariana a través del tiempo">
+                <div class="seccion-cabecera">
+                    <p class="seccion-etiqueta">A través del tiempo</p>
+                    <h3 class="seccion-titulo">Tu hermosa historia</h3>
+                    <p class="seccion-descripcion">Algunas fotos tuyas que me encantan, porque en cada una sigues siendo esa persona maravillosa que amo.</p>
+                </div>
+
+                <div class="carrusel" id="carrusel">
+                    <button class="carrusel-btn carrusel-btn-prev" id="carrusel-prev" type="button" aria-label="Foto anterior">&#10094;</button>
+
+                    <div class="carrusel-ventana">
+                        <div class="carrusel-pista" id="carrusel-pista">
+                            <figure class="carrusel-slide activa">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.35.02%20(1).jpeg" alt="Ariana foto 1" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.35.02%20(2).jpeg" alt="Ariana foto 2" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.35.02%20(3).jpeg" alt="Ariana foto 3" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.35.02.jpeg" alt="Ariana foto 4" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.35.03.jpeg" alt="Ariana foto 5" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.36.54.jpeg" alt="Ariana foto 6" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.37.57%20(1).jpeg" alt="Ariana foto 7" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.37.57%20(2).jpeg" alt="Ariana foto 8" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.37.57.jpeg" alt="Ariana foto 9" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.41.11%20(1).jpeg" alt="Ariana foto 10" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.41.11%20(2).jpeg" alt="Ariana foto 11" loading="lazy">
+                            </figure>
+
+                            <figure class="carrusel-slide">
+                                <img src="fotos-ari/WhatsApp%20Image%202026-11-27%20at%2009.41.11.jpeg" alt="Ariana foto 12" loading="lazy">
+                            </figure>
+                        </div>
+                    </div>
+
+                    <button class="carrusel-btn carrusel-btn-next" id="carrusel-next" type="button" aria-label="Foto siguiente">&#10095;</button>
+                </div>
+
+                <div class="carrusel-dots" id="carrusel-dots" aria-label="Indicadores de fotos"></div>
+            </section>
+
+            <section class="timeline" aria-label="Línea del tiempo de cumpleaños">
+                <div class="seccion-cabecera timeline-cabecera">
+                    <p class="seccion-etiqueta">Nuestra historia</p>
+                    <h3 class="seccion-titulo">Celebrandote año tras año</h3>
+                    <p class="seccion-descripcion">Los cumpleaños que hemos compartido y los que todavía nos esperan.</p>
+                </div>
+
+                <div class="timeline-linea" aria-hidden="true"></div>
+
+                <article class="timeline-item">
+                    <div class="timeline-marca" aria-hidden="true">
+                        <span class="timeline-punto"></span>
+                    </div>
+                    <div class="timeline-contenido">
+                        <p class="timeline-anio">2024</p>
+                        <h3 class="timeline-edad">Tus 23 años</h3>
+                        <p class="timeline-texto">Aun recuerdo el primer cumpleaños que pase a tu lado, recuerdo lo feliz que estabas con tu pastelito de los chicos que lloran
+                            , el verte sonreir me hizo querer pasar todos tus cumpleaños a tu lado.
+                        </p>
+                        <div class="timeline-media">
+                        <img class="timeline-foto" src="fotos/cumple2024.jpeg" alt="Foto del cumpleaños 2024 de Ariana">
+                        <video class="timeline-video" controls playsinline preload="metadata" muted>
+                            <source src="fotos/cumple2024.mp4" type="video/mp4">
+                            Tu navegador no pudo reproducir este video.
+                        </video>
+                        <div class="timeline-spotify">
+                            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1B62o4CbdL9ckGvwsz2cgn?utm_source=generator&si=e7605ab81e6649af" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-marca" aria-hidden="true">
+                        <span class="timeline-punto"></span>
+                    </div>
+                    <div class="timeline-contenido">
+                        <p class="timeline-anio">2025</p>
+                        <h3 class="timeline-edad">Tus 24 años</h3>
+                        <p class="timeline-texto">Aquí la prueba que la distancia nunca fue problema, porque no me importaria cruzar todo el mundo con tal de celebrar el dia que nacio la niña
+                            mas hermosa del mundo, te amo  mucho guapa
+                        </p>
+                        <div class="timeline-media">
+                        <img class="timeline-foto" src="fotos/cumple2025.jpeg" alt="Foto del cumpleaños 2025 de Ariana">
+                        <video class="timeline-video" controls playsinline preload="metadata" muted>
+                            <source src="fotos/cumple2025.mp4" type="video/mp4">
+                            Tu navegador no pudo reproducir este video.
+                        </video>
+                        <div class="timeline-spotify">
+                            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5KPYMz7DUZc6ZdcxNgfL18?utm_source=generator&si=89d6d0db553445a5" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                    </div>
+                </article>
+
+                <article class="timeline-item timeline-item-destacado">
+                    <div class="timeline-marca" aria-hidden="true">
+                        <span class="timeline-punto"></span>
+                    </div>
+                    <div class="timeline-contenido">
+                        <p class="timeline-anio">2026</p>
+                        <h3 class="timeline-edad">Este cumpleaños</h3>
+                        <p class="timeline-texto">Deseo todo lo bueno para ti, espero que estos 25 esten llenos de nuevas experiencias, que cumnplas muchos sueños y que sigas
+                            construyendo muchos logros mas, sobre todo que este año sea plenos, lleno de felicidad. Te merces lo mejor del mundo mi Ari
+                        </p>
+                        <div class="timeline-media">
+                            <div class="media-placeholder media-placeholder-especial">
+                                <span class="media-icono">✨</span>
+                                <p class="media-titulo">Un nuevo recuerdo por crear</p>
+                                <p class="media-nota">Debes grabar un video con Oswald para cargar en esta seccion y la linea del tiempo continue creciendo</p>
+                                <!-- Cuando tengas el video, reemplaza este bloque por:
+                                <video class="timeline-video" controls playsinline preload="metadata" muted>
+                                    <source src="fotos/video-2026.mp4" type="video/mp4">
+                                    Tu navegador no pudo reproducir este video.
+                                </video>
+                                -->
+                            </div>
+                        <div class="timeline-spotify">
+                            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5KPYMz7DUZc6ZdcxNgfL18?utm_source=generator&si=89d6d0db553445a5" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                        </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <footer class="cierre">
+                <p class="cierre-corazones" aria-hidden="true">♥ ♥ ♥</p>
+                <h2 class="cierre-titulo">Por muchos cumpleaños más a tu lado</h2>
+                <p class="cierre-firma">Con todo mi amor, Oswald</p>
+            </footer>
+        </section>
+    </main>
+
+    <div class="explosion-overlay" id="explosion-overlay" aria-hidden="true">
+        <div class="explosion-fotos" id="explosion-fotos"></div>
+        <div class="explosion-mensaje" id="explosion-mensaje">
+            <p>¡Feliz cumpleaños! <span class="explosion-pastel" aria-hidden="true">🎂</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
